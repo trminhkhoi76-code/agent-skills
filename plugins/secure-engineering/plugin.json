@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "secure-engineering",
+  "version": "0.1.0",
+  "description": "Evidence-first engineering workflows with explicit authorization boundaries and defensive security."
+}
