@@ -1,0 +1,14 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "trminhkhoi76-code"
+  },
+  "plugins": [
+    {
+      "name": "secure-engineering",
+      "source": "./plugins/secure-engineering",
+      "description": "Evidence-first engineering workflows with explicit authorization boundaries and defensive security.",
+      "version": "0.1.0"
+    }
+  ]
+}
