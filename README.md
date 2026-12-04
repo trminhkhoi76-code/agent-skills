@@ -2,6 +2,11 @@
 
 Security-conscious engineering skills for Claude Code, Codex and compatible Agent Skills hosts. Version 0.1.0 is a skills-only preview; no installation scripts, hooks, MCP servers, dependencies, background agents or telemetry.
 
+## Documentation
+
+- [Sổ tay Agent: giới hạn, quyền hạn, từng skill và security (VI)](docs/agent-handbook.vi.md)
+- [Hướng dẫn cài đặt và sử dụng plugin hoặc từng skill (VI)](docs/usage.vi.md)
+
 ## Skills
 
 - [investigation](plugins/secure-engineering/skills/investigation/SKILL.md) — Investigate a specific technical problem, unexpected behavior, or system question using bounded read-only evidence. Use for diagnosis before root cause is known; not for routine implementation.
